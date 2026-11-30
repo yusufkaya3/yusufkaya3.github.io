@@ -17,7 +17,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/yusufkaya3/yusufkaya3.github.io/tree/main/labs/lab01-git-introduction) |
+| 1 | Git Introduction | My first repository, commits and pushes |  |
 | 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/yusufkaya3/yusufkaya3.github.io/tree/main/labs/lab02-functions-arrays) |
 | 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/yusufkaya3/yusufkaya3.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/yusufkaya3/yusufkaya3.github.io/tree/main/labs/lab04-array-list) |
@@ -27,7 +27,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/yusufkaya3/yusufkaya3.github.io/tree/main/labs/lab08-searching-hashing) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/yusufkaya3/yusufkaya3.github.io/tree/main/labs/lab09-sorting) |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
+
 
 ---
 
@@ -52,4 +52,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+
